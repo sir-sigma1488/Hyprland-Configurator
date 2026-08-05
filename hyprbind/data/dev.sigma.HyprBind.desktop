@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=HyprBind — горячие клавиши
+GenericName=Настройка биндов Hyprland
+Comment=Назначить приложению сочетание клавиш без правки hyprland.lua
+Exec=__EXEC__
+Icon=input-keyboard
+Terminal=false
+Categories=Settings;DesktopSettings;Utility;
+Keywords=hyprland;бинд;бинды;клавиши;сочетание;keybind;hotkey;shortcut;
+StartupNotify=true
+StartupWMClass=dev.sigma.HyprBind
